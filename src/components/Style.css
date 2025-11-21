@@ -1,0 +1,20 @@
+header, main, footer ,h3 {
+  text-align: center;
+  color: blue;
+  padding: 20px;
+}
+header {
+  background-color: #0078D7;
+  color: white;
+}
+main {
+  background-color: #F0F0F0;
+}
+footer {
+  background-color: #333;
+  color: white;
+}
+img , button , card{
+     
+         margin-left: 40%;
+}
